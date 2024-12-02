@@ -21,3 +21,18 @@
   - Strukturierte Aufgabenstellung
   - Recherche
 - nächster Termin 2.12. 17:45
+
+# 02.12.
+- strukturierte Aufgabenstellung in Stichpunkten
+  - keine weichen Ziele
+  - konsistent, vollständig
+- alles muss begründet werden anhand von Kriterien (-> technische Entscheidungen)
+- Quelle der Quelle muss nicht angegeben werden
+- wenn zu wenig Quellen: Originalzitate machen ;)
+- zum nächsten Mal:
+  - alte strukt. Aufgst. in  Problembeschreibung integrieren
+  - strukt. Aufgst. in Stichpunkten
+  - weiterarbeiten an Grundlagen, aufbereiten 
+  - Kriterien für technische Entscheidungen
+  - ((Anforderungen))
+- nächster Termin 13.01. 17:45 (ab dann wöchentlich!)
