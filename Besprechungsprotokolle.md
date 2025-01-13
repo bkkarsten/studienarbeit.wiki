@@ -36,3 +36,16 @@
   - Kriterien für technische Entscheidungen
   - ((Anforderungen))
 - nächster Termin 13.01. 17:45 (ab dann wöchentlich!)
+
+# 13.01.
+- strukturierte Aufgabenstellung:
+  - in eigenes Kapitel
+  - Nummerierung A.B.
+- nächster Schritt: Anforderungen
+- Ziele -> Anforderungen
+  - Zieldefinition (was erreichen?)
+  - Zielgruppenanalyse (für wen?)
+  - vergleichbare Software betrachten
+  - ggf. siehe UE Handout aus SE
+- falls zu viel vorneweg genommen würde: "Objektivierung des Ziels xy" als Anforderung aufnehmen
+- nächster Termin 20.01. 17:45
