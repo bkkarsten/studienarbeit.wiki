@@ -49,3 +49,11 @@
   - ggf. siehe UE Handout aus SE
 - falls zu viel vorneweg genommen würde: "Objektivierung des Ziels xy" als Anforderung aufnehmen
 - nächster Termin 20.01. 17:45
+
+# 20.01.
+- Anforderungen nummerieren
+- visuelle Effekte definieren (mehrere Möglichkeiten kann man aufschreiben)
+- positiver Ton -> bloß "Ton", später spezifizieren. Oder Fanfarenton
+- positiver Ton & visuelle Effekte zu funktional
+- nächster Schritt: technische Entscheidungen treffen. Nebenher Grundlagen ausformulieren
+- nächster Termin 27.01. 17:45 (kann ggf. übersprungen werden, falls durch die Exkursion kein Fortschritt zustande kommt)
