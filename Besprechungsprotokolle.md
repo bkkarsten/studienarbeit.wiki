@@ -57,3 +57,7 @@
 - positiver Ton & visuelle Effekte zu funktional
 - nächster Schritt: technische Entscheidungen treffen. Nebenher Grundlagen ausformulieren
 - nächster Termin 27.01. 17:45 (kann ggf. übersprungen werden, falls durch die Exkursion kein Fortschritt zustande kommt)
+
+# 27.01.
+- Anforderungen passen
+- nächster Termin 03.02. 17:45
