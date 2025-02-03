@@ -61,3 +61,9 @@
 # 27.01.
 - Anforderungen passen
 - nächster Termin 03.02. 17:45
+
+# 03.02.
+- nicht viel geschafft wegen Krankheit
+- Schultheis stimmt zu: Datenbank nicht zwingend erforderlich
+- zum nächsten Mal: ausprobieren, wie zum Beispiel boost-Graphen oder Graphdatenbanken für C++ mit QuickQanava zusammen funktionieren (können)
+- nächster Termin 10.02. 17:45
