@@ -67,3 +67,13 @@
 - Schultheis stimmt zu: Datenbank nicht zwingend erforderlich
 - zum nächsten Mal: ausprobieren, wie zum Beispiel boost-Graphen oder Graphdatenbanken für C++ mit QuickQanava zusammen funktionieren (können)
 - nächster Termin 10.02. 17:45
+
+# 10.02.
+- nur ein bisschen in Qt einarbeiten gekonnt
+- Plan für Februar: 
+  - Einarbeiten in Qt & QuickQanava
+  - technische Entscheidungen fertig schreiben
+  - erste Sachen ins Konzeptionskapitel
+  - entsprechende Sachen implementieren
+- am Ball bleiben, Fokus auf Praxis
+- nächster Termin 17.02. 17:45
