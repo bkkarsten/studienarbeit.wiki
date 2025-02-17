@@ -77,3 +77,14 @@
   - entsprechende Sachen implementieren
 - am Ball bleiben, Fokus auf Praxis
 - nächster Termin 17.02. 17:45
+
+# 17.02.
+- praktisch anfangen!
+- Vorschlag: visuelles Design, UX, technisches Design klar trennen
+- Wahl der Testtrategie rausnehmen aus technischen Entscheidungen
+- 2 Unterkapitel: 
+  - UX, visuelles
+  - funkionales: technisches Design, Implementierung
+  - dabei nicht zu hyper-detailliert
+- Bibliotheken in "Methoden & Verfahren". Dies kommt nach der strukturierten Aufgabenstellung. Versionsnummern müssen enthalten sein.
+- nächster Termin 24.02. 17:45
