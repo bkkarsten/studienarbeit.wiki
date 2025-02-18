@@ -20,3 +20,14 @@
   - eine `dynamic_properties` mappt dabei Eigenschaften des Graphen auf die Bezeichnungen in der GraphML-Datei
   - dann halt die QuickQanava Nodes & Edges aus den Properties konstruieren und in einen QuickQanava Graphen einfügen.
 - Fazit bzgl. QuickQanava: geeignet 👍 auch wenn Dokumentation nicht so gut
+
+## 18.02.
+- Main Window mit Menüleiste hinzugefügt
+- QuickWidget für Anzeige von QML hinzugefügt
+- Problem: QML nimmt nicht die Größe des Fensters an
+- manuelles Setzen bei Größenänderung des Fensters, aber erzeugt Flackereffekte
+- lieber alles in QML machen
+- Menüleiste mit File -> New, Open, Save, Save As; Review
+- darunter ein Feld welches mit beliebigen QML-Inhalten belegt werden kann
+- alles in einer Klasse verwaltet
+- Funktionalität zum Öffnen von Dateien hinzugefügt (es wird außer einem Platzhalter aber noch nichts angezeigt)
