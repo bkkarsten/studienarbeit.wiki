@@ -31,3 +31,13 @@
 - darunter ein Feld welches mit beliebigen QML-Inhalten belegt werden kann
 - alles in einer Klasse verwaltet
 - Funktionalität zum Öffnen von Dateien hinzugefügt (es wird außer einem Platzhalter aber noch nichts angezeigt)
+
+## 19.02.
+- Fehlermeldungen hinzugefügt
+
+## 20.02.
+- Funktionalität zum Speichern, Speichern als, und erzeugen neuer Dateien hinzugefügt
+- dabei wird darauf geachtet, ob ungespeicherte Änderungen vorhanden sind. Falls ja, erhält man bei New File, Open und beim Schließen des Fensters die Möglichkeit, zu Speichern, Abzubrechen oder zu Verwerfen.
+- um das Ändern zu simulieren, gibt es auf dem Platzhalterinhalt einen Button der dies tut
+- im Dokumente-Verzeichnis des Nutzers wird ein Ordner erzeugt, in dem standardmäßig Dateien abgelegt werden können
+- Titel des Fensters wird dynamisch geändert (Welche Datei geöffnet & geändert oder nicht)
