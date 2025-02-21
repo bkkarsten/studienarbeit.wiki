@@ -41,3 +41,7 @@
 - um das Ändern zu simulieren, gibt es auf dem Platzhalterinhalt einen Button der dies tut
 - im Dokumente-Verzeichnis des Nutzers wird ein Ordner erzeugt, in dem standardmäßig Dateien abgelegt werden können
 - Titel des Fensters wird dynamisch geändert (Welche Datei geöffnet & geändert oder nicht)
+
+## 21.02.
+- Close Button hinzugefügt
+- refactoring
