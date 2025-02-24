@@ -88,3 +88,10 @@
   - dabei nicht zu hyper-detailliert
 - Bibliotheken in "Methoden & Verfahren". Dies kommt nach der strukturierten Aufgabenstellung. Versionsnummern müssen enthalten sein.
 - nächster Termin 24.02. 17:45
+
+# 24.02.
+- ganz gut vorangekommen
+- riesiges UML-Diagramm darf ruhig auf eine Seite, ist eh digital und man kann zoomen
+- zum nächsten Mal: 
+  - Datenstrukturen implementieren
+  - Graph visualisieren
