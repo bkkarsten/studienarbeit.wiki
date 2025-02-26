@@ -45,3 +45,8 @@
 ## 21.02.
 - Close Button hinzugefügt
 - refactoring
+
+## 26.02.
+- Content-Klasse hinzugefügt
+- ConceptNode-Klasse begonnen
+- Herausforderungen bei der dynamischen Erzeugung des QML-Objekts
