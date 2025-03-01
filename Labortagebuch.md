@@ -50,3 +50,11 @@
 - Content-Klasse hinzugefügt
 - ConceptNode-Klasse begonnen
 - Herausforderungen bei der dynamischen Erzeugung des QML-Objekts
+
+# 01.03.
+- viel rumprobieren bzgl der dynamischen Erzeugung der Quick-Objekte innerhalb der Knoten
+- nun eigene QML Datei für content (Column + Funtkionen zum Hinzufügen von Text und Bildern sowie zurücksetzen)
+- ContentOwner abstract class statt Content member
+- Frage: ContentOwner ruft besagte Funktionen auf oder signal an Content.qml und der macht das?
+- eher letzteres
+- aber Problem durch Rautenvererbung bzw Erbung mehrerer QObject-Erber
