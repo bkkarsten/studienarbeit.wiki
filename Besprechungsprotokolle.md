@@ -95,3 +95,7 @@
 - zum nächsten Mal: 
   - Datenstrukturen implementieren
   - Graph visualisieren
+
+# 03.03.
+- Fragen:
+  - wie genau Klassendiagramm? Pointer kennzeichnen? Alle Getter und Setter?
