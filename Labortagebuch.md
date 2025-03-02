@@ -63,3 +63,8 @@
 - ContentOwner implementiert
 - aber irgendwie führt es zu einem Seg-Fault innerhalb von QuickQanava wenn eine Node mit mehreren Basisklassen in einen Graphen eingefügt wird >:(
 - also doch wieder Content; CONTENTOWNER makro soll Methoden zur Verwaltung des Contents zu einer Klasse hinzufügen 
+- implementiert
+- Question implementiert
+- EdgeBase implementiert
+- QuestionEdge implementiert
+- ConceptNode::getOutgoingQuestions und ::getIncomingQuestions implementiert
