@@ -58,3 +58,8 @@
 - Frage: ContentOwner ruft besagte Funktionen auf oder signal an Content.qml und der macht das?
 - eher letzteres
 - aber Problem durch Rautenvererbung bzw Erbung mehrerer QObject-Erber
+
+## 02.03. 
+- ContentOwner implementiert
+- aber irgendwie führt es zu einem Seg-Fault innerhalb von QuickQanava wenn eine Node mit mehreren Basisklassen in einen Graphen eingefügt wird >:(
+- also doch wieder Content; CONTENTOWNER makro soll Methoden zur Verwaltung des Contents zu einer Klasse hinzufügen 
