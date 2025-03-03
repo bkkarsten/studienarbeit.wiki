@@ -97,6 +97,8 @@
   - Graph visualisieren
 
 # 03.03.
-- Fragen:
-  - wie genau Klassendiagramm? Pointer kennzeichnen? Alle Getter und Setter?
-  - (bei umständlichen Workarounds: Vereinfachung im Klassendiagramm erlaubt?)
+- wie genau Klassendiagramm? Pointer kennzeichnen? Alle Getter und Setter?
+  - Vereinfachte Version, die nur das nötigste und vor allem die Struktur zeigt
+  - im Anhang vollständige Klassen mit allen Methoden aber ohne Beziehungen untereinander
+- Content, ConceptNode, Question, EdgeBase, QuestionEdge implementiert
+- zum nächsten Mal: RelationNode, ConnectorEdge, KnowledgeGraph implementieren, sowie Dateispeicherung und -einlesen
