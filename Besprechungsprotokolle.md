@@ -99,3 +99,4 @@
 # 03.03.
 - Fragen:
   - wie genau Klassendiagramm? Pointer kennzeichnen? Alle Getter und Setter?
+  - (bei umständlichen Workarounds: Vereinfachung im Klassendiagramm erlaubt?)
