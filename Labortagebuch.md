@@ -68,3 +68,8 @@
 - EdgeBase implementiert
 - QuestionEdge implementiert
 - ConceptNode::getOutgoingQuestions und ::getIncomingQuestions implementiert
+
+## 06.03.
+- NodeBase hinzugefügt
+- ConnectorEdge, RelationNode implementiert
+- getContext und getAnswers implementiert
