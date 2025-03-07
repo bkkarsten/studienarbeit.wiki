@@ -73,3 +73,10 @@
 - NodeBase hinzugefügt
 - ConnectorEdge, RelationNode implementiert
 - getContext und getAnswers implementiert
+
+# 07.03.
+- KnowledgeGraph-Klasse hinzugefügt und für QML sichtbar gemacht
+- samt Methoden zum Einfügen der jeweiligen Knoten und Kanten
+- Boost installiert
+- Boost write_graphml leider nicht gut geeignet für Graphen mit verschiedenen Knoten- und Kantentypen
+- daher soll einfach json verwendet werden
