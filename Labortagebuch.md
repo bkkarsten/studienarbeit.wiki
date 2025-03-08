@@ -80,3 +80,7 @@
 - Boost installiert
 - Boost write_graphml leider nicht gut geeignet für Graphen mit verschiedenen Knoten- und Kantentypen
 - daher soll einfach json verwendet werden
+
+# 08.03.
+- json Speicherung implementiert
+- in den WindowManager integriert
