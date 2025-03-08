@@ -84,3 +84,4 @@
 # 08.03.
 - json Speicherung implementiert
 - in den WindowManager integriert
+- selbiges mit Laden des Graphen aus JSON
