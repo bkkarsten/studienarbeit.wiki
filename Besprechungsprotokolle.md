@@ -102,3 +102,12 @@
   - im Anhang vollständige Klassen mit allen Methoden aber ohne Beziehungen untereinander
 - Content, ConceptNode, Question, EdgeBase, QuestionEdge implementiert
 - zum nächsten Mal: RelationNode, ConnectorEdge, KnowledgeGraph implementieren, sowie Dateispeicherung und -einlesen
+
+# 10.03.
+- fehlende Knoten und Kanten implementiert
+- sowie Speicherung und Laden der Graphen
+- für Verlängerung Mail an Schultheis (1 / 2 Wochen)
+- zum nächsten Mal:
+  - schreiben zu Datenmodell
+  - Kontrollschema überlegen
+  - ggf implementieren
