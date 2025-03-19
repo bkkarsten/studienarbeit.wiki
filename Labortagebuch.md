@@ -85,3 +85,14 @@
 - json Speicherung implementiert
 - in den WindowManager integriert
 - selbiges mit Laden des Graphen aus JSON
+
+# 13.03.
+- Einfügen von Knoten per Doppelklick implementiert
+- Löschen von Knoten mit Del/Backsp implementiert
+- Resizing "zurückgeholt"
+
+# 20.03.
+- Standardeditor für Knoten entfernt
+- Dialog zur Bearbeitung von Content hinzugefügt
+- geöffnet durch Doppelklick
+- Verbindung mit dem Tracking der ungespeicherten Änderungen begonnen, aber refactoring der Contents nötig
