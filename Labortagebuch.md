@@ -96,3 +96,12 @@
 - Dialog zur Bearbeitung von Content hinzugefügt
 - geöffnet durch Doppelklick
 - Verbindung mit dem Tracking der ungespeicherten Änderungen begonnen, aber refactoring der Contents nötig
+
+# 21.03. 
+- Content-Funktionalität direkt in entsprechende Klassen (ohne Makro)
+- Content-Änderungen gelten als Änderungen
+- Bilder einfügen in Content
+
+# 22.03.
+- Kanten einfügen hinzugefügt
+- Kanten umbiegen begonnen
