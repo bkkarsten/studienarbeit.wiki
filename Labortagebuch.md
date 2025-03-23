@@ -105,3 +105,7 @@
 # 22.03.
 - Kanten einfügen hinzugefügt
 - Kanten umbiegen begonnen
+
+# 23.03.
+- Kanten umbiegen fertig
+- Slider für das Ändern der Gewichtung einer Frage hinzugefügt
