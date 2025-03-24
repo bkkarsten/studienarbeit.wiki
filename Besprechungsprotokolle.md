@@ -111,3 +111,12 @@
   - schreiben zu Datenmodell
   - Kontrollschema überlegen
   - ggf implementieren
+
+# 24.03.
+- UI-Bearbeitung implementiert
+- zum nächsten Mal:
+  - schreiben zu UI-Bearubeitung
+  - recherchieren zu Anki
+  - ggf. Abfragemodus zu implmenetieren anfangen
+- Termine ab jetzt um 20:00
+- nächster Termin: 31.03. 20:00
