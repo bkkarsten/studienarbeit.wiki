@@ -120,3 +120,6 @@
   - ggf. Abfragemodus zu implmenetieren anfangen
 - Termine ab jetzt um 20:00
 - nächster Termin: 31.03. 20:00
+
+# 31.03.
+Termin verpasst
