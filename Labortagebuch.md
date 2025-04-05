@@ -109,3 +109,7 @@
 # 23.03.
 - Kanten umbiegen fertig
 - Slider für das Ändern der Gewichtung einer Frage hinzugefügt
+
+# 05.04.
+- Interface für Karteikartenalgorithmen definiert
+- SM-2-Algorithmus implementiert
