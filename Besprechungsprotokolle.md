@@ -126,27 +126,27 @@ Termin verpasst
 
 # 07.04.
 - geschafft:
- - recherchiert zu Spaced Repetition
- - SM-2 implementiert sowie Teile der Abfrage-UI
+  - recherchiert zu Spaced Repetition
+  - SM-2 implementiert sowie Teile der Abfrage-UI
 - Überlegungen zur Graphtraversierung:
- - Gewichte = Tage bis zur gewünschten Wiederholung der Frage
- - wie geht man mit Sackgassen um? 
-  - Rücksprung erlaubt? -> Redunktion zu typischem Algorithmus schwierig
-  - nullgewichtete Rückwegkanten einfügen? -> sich ändernde Topologie macht das ganze sehr schwierig.
-  - alle Kanten bidirektional? Abfragen in andere Richtung inhaltlich nicht immer sinnvoll, aber das wird inkauf genommen.
- - zu wiederholende Knoten auswählen -> **Problem: eigentlich sollen Kanten abgefragt werden**
- - kürzesten Weg zwischen allen diesen berechnen
- - daraus neuen Graphen bauen
- - darauf mTSP anwenden 
+  - Gewichte = Tage bis zur gewünschten Wiederholung der Frage
+  - wie geht man mit Sackgassen um? 
+    - Rücksprung erlaubt? -> Redunktion zu typischem Algorithmus schwierig
+    - nullgewichtete Rückwegkanten einfügen? -> sich ändernde Topologie macht das ganze sehr schwierig.
+    - alle Kanten bidirektional? Abfragen in andere Richtung inhaltlich nicht immer sinnvoll, aber das wird inkauf genommen.
+  - zu wiederholende Knoten auswählen -> **Problem: eigentlich sollen Kanten abgefragt werden**
+  - kürzesten Weg zwischen allen diesen berechnen
+  - daraus neuen Graphen bauen
+  - darauf mTSP anwenden 
 - Fragen
- - Didaktisch sinnvoll, genaue Beschreibung des MS-2-Algorithmus in den Grundlagenteil zu packen oder vergisst man das zu schnell wieder?
-  - egal, alles dahin wo es hingehört
- - Wo sollen Überlegungen bzgl. Graphtraversierung oder TSP hin?
-  - strukturierte Aufgabenstellung betrachten und anpassen!
-  - wahrscheinlich nahe 4.4/4.5
+  - Didaktisch sinnvoll, genaue Beschreibung des MS-2-Algorithmus in den Grundlagenteil zu packen oder vergisst man das zu schnell wieder?
+    - egal, alles dahin wo es hingehört
+  - Wo sollen Überlegungen bzgl. Graphtraversierung oder TSP hin?
+    - strukturierte Aufgabenstellung betrachten und anpassen!
+    - wahrscheinlich nahe 4.4/4.5
 - Unittest passen zeitlich nicht mehr. Rausnehmen
 - Schultheis' Telefonnummer
 - zum nächsten Mal:
- - "klassisches Abfragen" fertigstellen
- - darüber schreiben
+  - "klassisches Abfragen" fertigstellen
+  - darüber schreiben
 - nächster Termin: 14.04. 20:00
