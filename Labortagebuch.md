@@ -113,3 +113,6 @@
 # 05.04.
 - Interface für Karteikartenalgorithmen definiert
 - SM-2-Algorithmus implementiert
+
+# 07.04.
+- Dummy-UI für Abfragemodus implementiert
