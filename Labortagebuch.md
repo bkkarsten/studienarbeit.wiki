@@ -51,7 +51,7 @@
 - ConceptNode-Klasse begonnen
 - Herausforderungen bei der dynamischen Erzeugung des QML-Objekts
 
-# 01.03.
+## 01.03.
 - viel rumprobieren bzgl der dynamischen Erzeugung der Quick-Objekte innerhalb der Knoten
 - nun eigene QML Datei für content (Column + Funtkionen zum Hinzufügen von Text und Bildern sowie zurücksetzen)
 - ContentOwner abstract class statt Content member
@@ -74,7 +74,7 @@
 - ConnectorEdge, RelationNode implementiert
 - getContext und getAnswers implementiert
 
-# 07.03.
+## 07.03.
 - KnowledgeGraph-Klasse hinzugefügt und für QML sichtbar gemacht
 - samt Methoden zum Einfügen der jeweiligen Knoten und Kanten
 - Boost installiert
@@ -116,3 +116,14 @@
 
 # 07.04.
 - Dummy-UI für Abfragemodus implementiert
+
+# 08.04.
+- ReviewModel Interface definiert
+- ClassicReview für klassiche (zufällige) Abfrage implementiert
+- ReviewSession für UI-Integration implementiert
+
+morgen: 
+- crash bei Antwortabgabe wegen JSON
+- Endscreen
+- Wieso mehrmals abfragen an 1 Tag möglich?
+- SM2-Funktionsfähigkeit überprüfen
