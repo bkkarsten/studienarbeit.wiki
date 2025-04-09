@@ -122,8 +122,7 @@
 - ClassicReview für klassiche (zufällige) Abfrage implementiert
 - ReviewSession für UI-Integration implementiert
 
-morgen: 
-- crash bei Antwortabgabe wegen JSON
-- Endscreen
-- Wieso mehrmals abfragen an 1 Tag möglich?
-- SM2-Funktionsfähigkeit überprüfen
+# 09.04.
+- crash bei Antwortabgabe wegen JSON behoben
+- jetzt werden nur noch fällige Fragen abgefragt
+- Ergebnis-Screen hinzugefügt mit Ton
