@@ -150,3 +150,12 @@ Termin verpasst
   - "klassisches Abfragen" fertigstellen
   - darüber schreiben
 - nächster Termin: 14.04. 20:00
+
+# 14.04.
+- Abfragemodus klassische Abfrage implementiert
+- Am Ende:
+  - Ergebnis -> strukt abhaken
+  - Reflexion/Diskussion/Fazit
+  - Ausblick
+- bis zum nächsten Montag: Implementierung graphbasierter Modus fertig bzw. so weit wie möglich (harte deadline)
+- nächster Termin: Dienstag 22.04. 18:30
