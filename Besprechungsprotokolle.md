@@ -159,3 +159,23 @@ Termin verpasst
   - Ausblick
 - bis zum nächsten Montag: Implementierung graphbasierter Modus fertig bzw. so weit wie möglich (harte deadline)
 - nächster Termin: Dienstag 22.04. 18:30
+
+# 22.04.
+- graphbasierte Abfrage implementiert 💪
+- darüber geschrieben
+- TODO Text:
+  - Grundlagen -> CPP und RPP
+  - Ergebnisteil
+  - Grundlagen ausformulieren
+  - Einleitung (neu) schreiben
+  - "Methoden und Verfahren"
+  - UML aktualisieren
+  - TODOs im Text abarbeiten
+- Methoden und Verfahren -> Tabelle Software & Version
+- Repository verlinken im Ergebnisteil/Fazit sowie Anhang
+- Abgabe
+  - Moodle bis Samstag 23:59
+  - Mail an Schultheis -> um Empfangsbestätigung bitten
+  - Versenden mit Einschreiben am Tag der Abgabe
+  - WICHTIG: vorher schauen wo man drucken kann und ob die Post am Samstag geöffnet hat!!!
+- nächster Termin: Freitag 25.04. 19:00
