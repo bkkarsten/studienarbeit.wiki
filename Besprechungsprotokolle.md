@@ -164,7 +164,7 @@ Termin verpasst
 - graphbasierte Abfrage implementiert 💪
 - darüber geschrieben
 - TODO Text:
-  - [ ] Grundlagen -> CPP und RPP
+  - [x] Grundlagen -> CPP und RPP
   - [x] Ergebnisteil
   - [ ] Grundlagen ausformulieren
   - [ ] Einleitung (neu) schreiben
