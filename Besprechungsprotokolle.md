@@ -164,13 +164,13 @@ Termin verpasst
 - graphbasierte Abfrage implementiert 💪
 - darüber geschrieben
 - TODO Text:
-  - Grundlagen -> CPP und RPP
-  - Ergebnisteil
-  - Grundlagen ausformulieren
-  - Einleitung (neu) schreiben
-  - "Methoden und Verfahren"
-  - UML aktualisieren
-  - TODOs im Text abarbeiten
+  - [ ] Grundlagen -> CPP und RPP
+  - [ ] Ergebnisteil
+  - [ ] Grundlagen ausformulieren
+  - [ ] Einleitung (neu) schreiben
+  - [ ] "Methoden und Verfahren"
+  - [ ] UML aktualisieren
+  - [ ] TODOs im Text abarbeiten
 - Methoden und Verfahren -> Tabelle Software & Version
 - Repository verlinken im Ergebnisteil/Fazit sowie Anhang
 - Abgabe
