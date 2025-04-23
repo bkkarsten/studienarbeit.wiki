@@ -171,6 +171,7 @@ Termin verpasst
   - [ ] "Methoden und Verfahren"
   - [ ] UML aktualisieren
   - [ ] TODOs im Text abarbeiten
+  - [ ] Abstract schreiben
 - Methoden und Verfahren -> Tabelle Software & Version
 - Repository verlinken im Ergebnisteil/Fazit sowie Anhang
 - Abgabe
