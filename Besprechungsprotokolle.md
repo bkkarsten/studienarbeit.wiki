@@ -168,7 +168,7 @@ Termin verpasst
   - [x] Ergebnisteil
   - [x] Grundlagen ausformulieren
   - [ ] Einleitung (neu) schreiben
-  - [ ] "Methoden und Verfahren"
+  - [x] "Methoden und Verfahren"
   - [ ] UML aktualisieren
   - [ ] TODOs im Text abarbeiten
   - [x] Abstract schreiben
