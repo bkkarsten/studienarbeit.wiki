@@ -167,7 +167,7 @@ Termin verpasst
   - [x] Grundlagen -> CPP und RPP
   - [x] Ergebnisteil
   - [x] Grundlagen ausformulieren
-  - [ ] Einleitung (neu) schreiben
+  - [x] Einleitung (neu) schreiben
   - [x] "Methoden und Verfahren"
   - [ ] UML aktualisieren
   - [ ] TODOs im Text abarbeiten
@@ -180,3 +180,17 @@ Termin verpasst
   - Versenden mit Einschreiben am Tag der Abgabe
   - WICHTIG: vorher schauen wo man drucken kann und ob die Post am Samstag geöffnet hat!!!
 - nächster Termin: Freitag 25.04. 19:00
+
+# 25.04.
+- Feedback dann für Bachelorarbeit:
+  - in Methoden und Verfahren das SE-Vorgehen mit beschreiben
+  - für Grundlagen -> Autornamen aufführen
+  - Anforderungsdefinitionnen benötigen Begründungen
+  - Generell alles nicht so aus der Luft greifen
+  - so soll klar werden von wem was kommt: von einem Autor oder von mir?
+  - mehr Eigenlob 
+- Für Einleitung:
+  - Abstract ignorieren
+  - und darf Sachen beinhalten die in Motivation/Problembeschreibung kommen
+- mögliche Bachelorbetreuer: Gerhards, Kaiser
+- noch Einleitung schreiben & über den Text gehen und dann: FERTIG
