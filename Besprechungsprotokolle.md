@@ -166,12 +166,12 @@ Termin verpasst
 - TODO Text:
   - [x] Grundlagen -> CPP und RPP
   - [x] Ergebnisteil
-  - [ ] Grundlagen ausformulieren
+  - [x] Grundlagen ausformulieren
   - [ ] Einleitung (neu) schreiben
   - [ ] "Methoden und Verfahren"
   - [ ] UML aktualisieren
   - [ ] TODOs im Text abarbeiten
-  - [ ] Abstract schreiben
+  - [x] Abstract schreiben
 - Methoden und Verfahren -> Tabelle Software & Version
 - Repository verlinken im Ergebnisteil/Fazit sowie Anhang
 - Abgabe
